@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../slides.css">
+<style>html,body{margin:0;padding:0;width:1280px;height:720px;overflow:hidden;}</style>
+</head><body>
+<div class="slide" id="s02">
+  <div class="s-head">
+    <div class="left">
+      <div class="s-kicker">ISA-95 · 제조 IT 지형</div>
+      <h1 class="s-title">제조 IT 지형 — <em>ISA-95 5계층</em> (L0 현장 → L4 경영)</h1>
+      <p class="s-lead">이 계층이 무너지면 데이터는 위로 올라가지 못하고 <b>지시는 아래로 내려가지 못합니다</b>.</p>
+    </div>
+    <div class="s-right">
+      <img src="../../assets/kaist-logo.png" alt="KAIST">
+      <div class="s-chip-lecture">제7강 <span>OT/IT 통합과 엣지-클라우드</span></div>
+    </div>
+  </div>
+  <div class="s-body">
+    <div style="display:flex; flex-direction:column; gap:7px;"><div style="display:flex; align-items:stretch; gap:10px;"><div style="width:124px; flex:none; background:#0d7a4b; color:#fff; border-radius:10px; padding:8px 10px; font-size:12.5px; font-weight:900; display:flex; flex-direction:column; justify-content:center; line-height:1.3;">L4 경영 · ERP</div><div style="flex:1; display:flex; gap:8px; background:var(--green-bg); border:1.5px solid var(--green-line); border-radius:11px; padding:8px;"><div style="flex:1; background:#fff; border:1.5px solid var(--green-line); border-radius:9px; padding:7px 11px;"><div style="font-size:14px; font-weight:900; color:var(--b9); line-height:1.25;">이알피</div><div style="font-size:12.3px; color:var(--slate); line-height:1.35; margin-top:1px;">주문 · 구매 · 재무 · 인사</div></div></div></div><div style="display:flex; align-items:stretch; gap:10px;"><div style="width:124px; flex:none; background:#0066CC; color:#fff; border-radius:10px; padding:8px 10px; font-size:12.5px; font-weight:900; display:flex; flex-direction:column; justify-content:center; line-height:1.3;">L3 제조 실행 · MES</div><div style="flex:1; display:flex; gap:8px; background:var(--b1); border:1.5px solid var(--b2); border-radius:11px; padding:8px;"><div style="flex:1; background:#fff; border:1.5px solid var(--b2); border-radius:9px; padding:7px 11px;"><div style="font-size:14px; font-weight:900; color:var(--b9); line-height:1.25;">엠이에스</div><div style="font-size:12.3px; color:var(--slate); line-height:1.35; margin-top:1px;">작업 지시 · 품질 · 재고 · 추적성</div></div></div></div><div style="display:flex; align-items:stretch; gap:10px;"><div style="width:124px; flex:none; background:#0066CC; color:#fff; border-radius:10px; padding:8px 10px; font-size:12.5px; font-weight:900; display:flex; flex-direction:column; justify-content:center; line-height:1.3;">L2 감시 · 제어 · SCADA</div><div style="flex:1; display:flex; gap:8px; background:var(--b1); border:1.5px solid var(--b2); border-radius:11px; padding:8px;"><div style="flex:1; background:#fff; border:1.5px solid var(--b2); border-radius:9px; padding:7px 11px;"><div style="font-size:14px; font-weight:900; color:var(--b9); line-height:1.25;">스카다 · 에이치엠아이</div><div style="font-size:12.3px; color:var(--slate); line-height:1.35; margin-top:1px;">여러 설비를 한 화면에서 보고 조작</div></div></div></div><div style="display:flex; align-items:stretch; gap:10px;"><div style="width:124px; flex:none; background:#0066CC; color:#fff; border-radius:10px; padding:8px 10px; font-size:12.5px; font-weight:900; display:flex; flex-direction:column; justify-content:center; line-height:1.3;">L1 제어 · PLC</div><div style="flex:1; display:flex; gap:8px; background:var(--b1); border:1.5px solid var(--b2); border-radius:11px; padding:8px;"><div style="flex:1; background:#fff; border:1.5px solid var(--b2); border-radius:9px; padding:7px 11px;"><div style="font-size:14px; font-weight:900; color:var(--b9); line-height:1.25;">피엘씨</div><div style="font-size:12.3px; color:var(--slate); line-height:1.35; margin-top:1px;">모터·밸브를 밀리초 단위로 제어</div></div></div></div><div style="display:flex; align-items:stretch; gap:10px;"><div style="width:124px; flex:none; background:#4d5d78; color:#fff; border-radius:10px; padding:8px 10px; font-size:12.5px; font-weight:900; display:flex; flex-direction:column; justify-content:center; line-height:1.3;">L0 현장</div><div style="flex:1; display:flex; gap:8px; background:#eef1f6; border:1.5px solid #dde3ec; border-radius:11px; padding:8px;"><div style="flex:1; background:#fff; border:1.5px solid #dde3ec; border-radius:9px; padding:7px 11px;"><div style="font-size:14px; font-weight:900; color:var(--b9); line-height:1.25;">센서 · 액추에이터 · 로봇</div><div style="font-size:12.3px; color:var(--slate); line-height:1.35; margin-top:1px;">물리 세계와 만나는 지점</div></div></div></div></div><div style="margin-top:12px;"><div class="callout warn" style="align-items:center; padding:11px 16px;"><span class="ct">실무에서 가장 자주 막히는 곳</span><div><b>L2 스카다와 L3 엠이에스 사이의 경계</b>입니다 — 여기서 데이터가 끊기면 AI는 판단할 재료를 잃습니다.</div></div></div>
+  </div>
+  <div class="s-foot">
+    <span><b>KAIST 창업원</b> · 다크 팩토리 &amp; 피지컬 AI 10강 — 불을 끄고 돌아가는 공장의 공학과 경제학</span>
+    <span style="display:flex;align-items:center"><span class="dots"><i></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>KAIST 창업원 최명재 교수 · 제7강 02 / 12</span>
+  </div>
+</div></body></html>

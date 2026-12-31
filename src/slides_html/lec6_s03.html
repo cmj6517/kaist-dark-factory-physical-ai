@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../slides.css">
+<style>html,body{margin:0;padding:0;width:1280px;height:720px;overflow:hidden;}</style>
+</head><body>
+<div class="slide" id="s03">
+  <div class="s-head">
+    <div class="left">
+      <div class="s-kicker">IMITATION LEARNING · 모방학습</div>
+      <h1 class="s-title">모방학습(Imitation Learning) — <em>ACT · Diffusion Policy</em>와 시범의 품질</h1>
+      <p class="s-lead">사람의 기술을 그대로 옮길 수 있지만, <b>시범의 품질</b>에 크게 의존합니다.</p>
+    </div>
+    <div class="s-right">
+      <img src="../../assets/kaist-logo.png" alt="KAIST">
+      <div class="s-chip-lecture">제6강 <span>로봇 파운데이션 모델과 학습</span></div>
+    </div>
+  </div>
+  <div class="s-body">
+    <div class="flowline"><div class="fl blue" style="flex:1; padding:11px 7px;"><div class="ic">1</div><div class="t" style="font-size:16px;">① 시범</div><div class="s">사람이 로봇을 조종해 성공 궤적을 여러 번</div></div><div class="arr">→</div><div class="fl blue" style="flex:1; padding:11px 7px;"><div class="ic">2</div><div class="t" style="font-size:16px;">② 학습</div><div class="s">관찰 → 행동 쌍을 학습 (ACT · Diffusion Policy)</div></div><div class="arr">→</div><div class="fl green" style="flex:1; padding:11px 7px;"><div class="ic">3</div><div class="t" style="font-size:16px;">③ 실행</div><div class="s">새 상황에서 같은 방식으로 행동</div></div></div><div style="margin-top:14px;"><div style="display:grid; grid-template-columns:repeat(2,1fr); gap:12px;"><div style="flex:1; min-width:0; border:1.5px solid var(--b2); border-radius:14px; overflow:hidden; background:#fff; display:flex; flex-direction:column;"><div style="background:#0066CC; color:#fff; padding:7px 13px; font-size:15px; font-weight:900;">대표 기법</div><div style="padding:10px 13px 8px 13px; flex:1;"><div style="display:flex; gap:7px; font-size:13.5px; line-height:1.42; color:var(--ink2); margin-bottom:5px;"><span style="color:#0066CC; font-weight:900; flex:none;">•</span><span><b>ACT</b> — 행동 청크 트랜스포머: 한 번의 시범으로 빠르게</span></div><div style="display:flex; gap:7px; font-size:13.5px; line-height:1.42; color:var(--ink2); margin-bottom:5px;"><span style="color:#0066CC; font-weight:900; flex:none;">•</span><span><b>Diffusion Policy</b> — 행동을 연속 분포로 표현해 부드럽게</span></div><div style="display:flex; gap:7px; font-size:13.5px; line-height:1.42; color:var(--ink2); margin-bottom:5px;"><span style="color:#0066CC; font-weight:900; flex:none;">•</span><span>행동을 짧은 조각(chunk)으로 예측해 안정성 확보</span></div></div></div><div style="flex:1; min-width:0; border:1.5px solid var(--amber-line); border-radius:14px; overflow:hidden; background:#fff; display:flex; flex-direction:column;"><div style="background:#b56a00; color:#fff; padding:7px 13px; font-size:15px; font-weight:900;">장점과 단점</div><div style="padding:10px 13px 8px 13px; flex:1;"><div style="display:flex; gap:7px; font-size:13.5px; line-height:1.42; color:var(--ink2); margin-bottom:5px;"><span style="color:#b56a00; font-weight:900; flex:none;">•</span><span>장점: 구현이 빠르고 사람의 기술을 그대로 옮김</span></div><div style="display:flex; gap:7px; font-size:13.5px; line-height:1.42; color:var(--ink2); margin-bottom:5px;"><span style="color:#b56a00; font-weight:900; flex:none;">•</span><span>단점: 시범에서 보지 못한 상황에서 실패</span></div><div style="display:flex; gap:7px; font-size:13.5px; line-height:1.42; color:var(--ink2); margin-bottom:5px;"><span style="color:#b56a00; font-weight:900; flex:none;">•</span><span>성공 구간만 골라내는 전처리가 품질을 좌우</span></div></div></div></div></div><div style="margin-top:12px;"><div class="callout gate" style="align-items:center; padding:11px 16px;"><span class="ct">데이터의 질</span><div>시범을 자르고 정리하는 <b>전처리</b>가 학습 결과의 절반을 좌우합니다 — 성공 구간 라벨링이 중요한 노하우입니다.</div></div></div>
+  </div>
+  <div class="s-foot">
+    <span><b>KAIST 창업원</b> · 다크 팩토리 &amp; 피지컬 AI 10강 — 불을 끄고 돌아가는 공장의 공학과 경제학</span>
+    <span style="display:flex;align-items:center"><span class="dots"><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>KAIST 창업원 최명재 교수 · 제6강 03 / 12</span>
+  </div>
+</div></body></html>

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../slides.css">
+<style>html,body{margin:0;padding:0;width:1280px;height:720px;overflow:hidden;}</style>
+</head><body>
+<div class="slide" id="s05">
+  <div class="s-head">
+    <div class="left">
+      <div class="s-kicker">LOOP · 인지-추론-행동 폐루프</div>
+      <h1 class="s-title">인지-추론-행동 폐루프 — 보고, 판단하고, 움직이고, <em>확인한다</em></h1>
+      <p class="s-lead">열린 루프는 오차가 쌓이고, <b>닫힌 루프</b>는 매 순간 오차를 줄입니다.</p>
+    </div>
+    <div class="s-right">
+      <img src="../../assets/kaist-logo.png" alt="KAIST">
+      <div class="s-chip-lecture">제2강 <span>피지컬 AI의 원리</span></div>
+    </div>
+  </div>
+  <div class="s-body">
+    <div class="flowline"><div class="fl blue" style="flex:1; padding:11px 7px;"><div class="ic">1</div><div class="t" style="font-size:16px;">인지 Perceive</div><div class="s">센서에서 지금 상황을 읽는다</div></div><div class="arr">→</div><div class="fl blue" style="flex:1; padding:11px 7px;"><div class="ic">2</div><div class="t" style="font-size:16px;">추론 Reason</div><div class="s">목표를 작은 단계로 나눈다</div></div><div class="arr">→</div><div class="fl green" style="flex:1; padding:11px 7px;"><div class="ic">3</div><div class="t" style="font-size:16px;">행동 Act</div><div class="s">관절·그리퍼의 움직임으로 바꾼다</div></div><div class="arr">→</div><div class="fl green" style="flex:1; padding:11px 7px;"><div class="ic">4</div><div class="t" style="font-size:16px;">관찰 Observe</div><div class="s">결과를 다시 센서로 확인한다</div></div></div><div style="margin-top:14px;"><div style="display:flex; gap:12px; align-items:stretch;"><div style="flex:1; min-width:0; background:var(--red-bg); border:1.5px solid var(--red-line); border-radius:14px; padding:11px 13px;"><div style="display:flex; align-items:center; gap:8px; margin-bottom:8px;"><span class="chip red">OPEN</span><b style="font-size:16px; color:#a30f2c;">열린 루프 (Open loop)</b></div><div style="display:flex; flex-direction:column; gap:5px;"><div style="background:#fff; border:1px solid var(--red-line); border-radius:8px; padding:6px 10px; font-size:13.3px; color:var(--ink2); line-height:1.4;">명령을 한 번 보내고 끝</div><div style="background:#fff; border:1px solid var(--red-line); border-radius:8px; padding:6px 10px; font-size:13.3px; color:var(--ink2); line-height:1.4;">오차가 쌓여도 보정하지 못함</div><div style="background:#fff; border:1px solid var(--red-line); border-radius:8px; padding:6px 10px; font-size:13.3px; color:var(--ink2); line-height:1.4;">조명·마찰 변화에 취약</div></div></div><div class="arr" style="font-size:24px;">→</div><div style="flex:1; min-width:0; background:var(--b1); border:1.5px solid var(--b2); border-radius:14px; padding:11px 13px;"><div style="display:flex; align-items:center; gap:8px; margin-bottom:8px;"><span class="chip blue">CLOSED</span><b style="font-size:16px; color:var(--b7);">닫힌 루프 (Closed loop)</b></div><div style="display:flex; flex-direction:column; gap:5px;"><div style="background:#fff; border:1px solid var(--b2); border-radius:8px; padding:6px 10px; font-size:13.3px; color:var(--ink2); line-height:1.4;">매 순간 결과를 관찰해 보정</div><div style="background:#fff; border:1px solid var(--b2); border-radius:8px; padding:6px 10px; font-size:13.3px; color:var(--ink2); line-height:1.4;">실패를 감지하고 다시 시도</div><div style="background:#fff; border:1px solid var(--b2); border-radius:8px; padding:6px 10px; font-size:13.3px; color:var(--ink2); line-height:1.4;">30ms 늦으면 물체는 이미 다른 자리에</div></div></div></div></div><div style="margin-top:12px;"><div class="callout warn" style="align-items:center; padding:11px 16px;"><span class="ct">시간이 맞아야 돈다</span><div>카메라 영상이 <b>30밀리초</b>만 늦게 와도 빠르게 움직이는 물체는 다른 위치에 찍힙니다 — 그래서 시간 동기화가 중요합니다.</div></div></div>
+  </div>
+  <div class="s-foot">
+    <span><b>KAIST 창업원</b> · 다크 팩토리 &amp; 피지컬 AI 10강 — 불을 끄고 돌아가는 공장의 공학과 경제학</span>
+    <span style="display:flex;align-items:center"><span class="dots"><i></i><i></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>KAIST 창업원 최명재 교수 · 제2강 05 / 12</span>
+  </div>
+</div></body></html>

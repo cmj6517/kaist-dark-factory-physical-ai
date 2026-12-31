@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../slides.css">
+<style>html,body{margin:0;padding:0;width:1280px;height:720px;overflow:hidden;}</style>
+</head><body>
+<div class="slide" id="s05">
+  <div class="s-head">
+    <div class="left">
+      <div class="s-kicker">OPC UA + MQTT · 보완 관계</div>
+      <h1 class="s-title">OPC UA와 MQTT — 설비의 <em>의미를 표준화</em>하고, <em>가볍게 실어 나른다</em></h1>
+      <p class="s-lead">둘은 경쟁자가 아니라 <b>보완 관계</b>입니다.</p>
+    </div>
+    <div class="s-right">
+      <img src="../../assets/kaist-logo.png" alt="KAIST">
+      <div class="s-chip-lecture">제7강 <span>OT/IT 통합과 엣지-클라우드</span></div>
+    </div>
+  </div>
+  <div class="s-body">
+    <div style="display:flex; flex-direction:column; gap:7px;"><div style="display:flex; align-items:stretch; gap:10px;"><div style="width:124px; flex:none; background:#0066CC; color:#fff; border-radius:10px; padding:8px 10px; font-size:12.5px; font-weight:900; display:flex; flex-direction:column; justify-content:center; line-height:1.3;">① 현장 설비</div><div style="flex:1; display:flex; gap:8px; background:var(--b1); border:1.5px solid var(--b2); border-radius:11px; padding:8px;"><div style="flex:1; background:#fff; border:1.5px solid var(--b2); border-radius:9px; padding:7px 11px;"><div style="font-size:14px; font-weight:900; color:var(--b9); line-height:1.25;">설비 · 로봇</div><div style="font-size:12.3px; color:var(--slate); line-height:1.35; margin-top:1px;">제조사마다 다른 태그 이름 · 프로토콜</div></div></div></div><div style="display:flex; align-items:stretch; gap:10px;"><div style="width:124px; flex:none; background:#0066CC; color:#fff; border-radius:10px; padding:8px 10px; font-size:12.5px; font-weight:900; display:flex; flex-direction:column; justify-content:center; line-height:1.3;">② OPC UA 서버</div><div style="flex:1; display:flex; gap:8px; background:var(--b1); border:1.5px solid var(--b2); border-radius:11px; padding:8px;"><div style="flex:1; background:#fff; border:1.5px solid var(--b2); border-radius:9px; padding:7px 11px;"><div style="font-size:14px; font-weight:900; color:var(--b9); line-height:1.25;">표준 정보 모델</div><div style="font-size:12.3px; color:var(--slate); line-height:1.35; margin-top:1px;">태그 이름을 표준 모델로 통일 · 인증 · 암호화</div></div></div></div><div style="display:flex; align-items:stretch; gap:10px;"><div style="width:124px; flex:none; background:#0066CC; color:#fff; border-radius:10px; padding:8px 10px; font-size:12.5px; font-weight:900; display:flex; flex-direction:column; justify-content:center; line-height:1.3;">③ 엣지 게이트웨이</div><div style="flex:1; display:flex; gap:8px; background:var(--b1); border:1.5px solid var(--b2); border-radius:11px; padding:8px;"><div style="flex:1; background:#fff; border:1.5px solid var(--b2); border-radius:9px; padding:7px 11px;"><div style="font-size:14px; font-weight:900; color:var(--b9); line-height:1.25;">변환 · 필터</div><div style="font-size:12.3px; color:var(--slate); line-height:1.35; margin-top:1px;">오래된 프로토콜 변환 · 필요 데이터만 추림</div></div></div></div><div style="display:flex; align-items:stretch; gap:10px;"><div style="width:124px; flex:none; background:#0d7a4b; color:#fff; border-radius:10px; padding:8px 10px; font-size:12.5px; font-weight:900; display:flex; flex-direction:column; justify-content:center; line-height:1.3;">④ MQTT · Sparkplug B</div><div style="flex:1; display:flex; gap:8px; background:var(--green-bg); border:1.5px solid var(--green-line); border-radius:11px; padding:8px;"><div style="flex:1; background:#fff; border:1.5px solid var(--green-line); border-radius:9px; padding:7px 11px;"><div style="font-size:14px; font-weight:900; color:var(--b9); line-height:1.25;">발행-구독</div><div style="font-size:12.3px; color:var(--slate); line-height:1.35; margin-top:1px;">경량으로 클라우드·다른 시스템에 전달</div></div></div></div></div><div style="margin-top:14px;"><div class="callout tip" style="align-items:center; padding:11px 16px;"><span class="ct">이 구조가 자리 잡으면서</span><div>설비 제조사가 달라도 <b>같은 방식으로 데이터를 모을 수 있게</b> 되었습니다.</div></div></div><div style="margin-top:10px;"><div class="callout ok" style="align-items:center; padding:11px 16px;"><span class="ct">보안 관점</span><div>오피시 유에이는 <b>사용자 인증과 암호화</b>를 지원하므로 오래된 프로토콜보다 안전한 선택입니다.</div></div></div>
+  </div>
+  <div class="s-foot">
+    <span><b>KAIST 창업원</b> · 다크 팩토리 &amp; 피지컬 AI 10강 — 불을 끄고 돌아가는 공장의 공학과 경제학</span>
+    <span style="display:flex;align-items:center"><span class="dots"><i></i><i></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>KAIST 창업원 최명재 교수 · 제7강 05 / 12</span>
+  </div>
+</div></body></html>

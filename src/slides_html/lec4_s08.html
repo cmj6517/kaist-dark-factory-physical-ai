@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../slides.css">
+<style>html,body{margin:0;padding:0;width:1280px;height:720px;overflow:hidden;}</style>
+</head><body>
+<div class="slide" id="s08">
+  <div class="s-head">
+    <div class="left">
+      <div class="s-kicker">METRICS · 과탐과 미검</div>
+      <h1 class="s-title">검출 성능의 두 오류 — <em>과탐</em>과 <em>미검</em>, 비용으로 기준선을 정한다</h1>
+      <p class="s-lead">불량이 1%도 안 되는 공정에서 <b>정확도 99%</b>는 아무것도 보장하지 않습니다.</p>
+    </div>
+    <div class="s-right">
+      <img src="../../assets/kaist-logo.png" alt="KAIST">
+      <div class="s-chip-lecture">제4강 <span>센서 융합과 공간 지능</span></div>
+    </div>
+  </div>
+  <div class="s-body">
+    <div style="display:grid; grid-template-columns:1fr 1fr; gap:10px;"><div style="background:var(--red-bg); border:1.5px solid var(--red-line); border-radius:13px; padding:11px 13px;"><div style="font-size:12px; font-weight:900; letter-spacing:0.08em; color:#d81e3f; margin-bottom:4px;">과탐 (False Positive)</div><div style="font-size:13.8px; line-height:1.45; color:var(--ink2);"><b>정상</b>을 불량으로 잘못 판정<br>→ 다시 검사하면 됨 (비용 작음)</div></div><div style="background:var(--b1); border:1.5px solid var(--b2); border-radius:13px; padding:11px 13px;"><div style="font-size:12px; font-weight:900; letter-spacing:0.08em; color:#0066CC; margin-bottom:4px;">정탐 (True Positive)</div><div style="font-size:13.8px; line-height:1.45; color:var(--ink2);"><b>불량</b>을 불량으로 잡음<br>→ 재작업·폐기 절감</div></div><div style="background:var(--amber-bg); border:1.5px solid var(--amber-line); border-radius:13px; padding:11px 13px;"><div style="font-size:12px; font-weight:900; letter-spacing:0.08em; color:#b56a00; margin-bottom:4px;">미검 (False Negative)</div><div style="font-size:13.8px; line-height:1.45; color:var(--ink2);"><b>불량</b>을 정상으로 넘김 (미검)<br>→ 고객 반품·리콜·신뢰 상실</div></div><div style="background:var(--green-bg); border:1.5px solid var(--green-line); border-radius:13px; padding:11px 13px;"><div style="font-size:12px; font-weight:900; letter-spacing:0.08em; color:#0d7a4b; margin-bottom:4px;">정상 통과 (True Negative)</div><div style="font-size:13.8px; line-height:1.45; color:var(--ink2);"><b>정상</b>을 정상으로 통과<br>→ 정상 운영</div></div></div><div style="margin-top:12px;"><div style="display:grid; grid-template-columns:repeat(3,1fr); gap:12px;"><div style="border:1.5px solid var(--b2); border-radius:14px; padding:12px 14px; background:var(--b1); text-align:center;"><div style="font-size:34px; font-weight:900; color:#0066CC; line-height:1.05; letter-spacing:-0.02em;">재현율</div><div style="font-size:14.5px; font-weight:900; color:var(--b9); margin-top:4px;">불량을 얼마나 잡아내나</div><div style="font-size:12.5px; color:var(--slate); line-height:1.35; margin-top:3px;">Recall — 미검을 줄이는 지표</div></div><div style="border:1.5px solid var(--b2); border-radius:14px; padding:12px 14px; background:var(--b1); text-align:center;"><div style="font-size:34px; font-weight:900; color:#0066CC; line-height:1.05; letter-spacing:-0.02em;">정밀도</div><div style="font-size:14.5px; font-weight:900; color:var(--b9); margin-top:4px;">불량이라 한 것 중 진짜 비율</div><div style="font-size:12.5px; color:var(--slate); line-height:1.35; margin-top:3px;">Precision — 과탐을 줄이는 지표</div></div><div style="border:1.5px solid var(--green-line); border-radius:14px; padding:12px 14px; background:var(--green-bg); text-align:center;"><div style="font-size:34px; font-weight:900; color:#0d7a4b; line-height:1.05; letter-spacing:-0.02em;">비용 기준</div><div style="font-size:14.5px; font-weight:900; color:var(--b9); margin-top:4px;">두 오류의 비용이 다르다</div><div style="font-size:12.5px; color:var(--slate); line-height:1.35; margin-top:3px;">고객에게 간 불량 > 과탐 1건</div></div></div></div><div style="margin-top:12px;"><div class="callout gate" style="align-items:center; padding:11px 16px;"><span class="ct">운영 루프</span><div>판정 결과를 샘플링해 <b>사람이 다시 확인</b>하고, 그 데이터로 모델을 꾸준히 다시 학습시켜야 합니다.</div></div></div>
+  </div>
+  <div class="s-foot">
+    <span><b>KAIST 창업원</b> · 다크 팩토리 &amp; 피지컬 AI 10강 — 불을 끄고 돌아가는 공장의 공학과 경제학</span>
+    <span style="display:flex;align-items:center"><span class="dots"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i></span>KAIST 창업원 최명재 교수 · 제4강 08 / 12</span>
+  </div>
+</div></body></html>

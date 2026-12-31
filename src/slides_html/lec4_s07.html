@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../slides.css">
+<style>html,body{margin:0;padding:0;width:1280px;height:720px;overflow:hidden;}</style>
+</head><body>
+<div class="slide" id="s07">
+  <div class="s-head">
+    <div class="left">
+      <div class="s-kicker">INSPECTION · 실시간 결함 검출</div>
+      <h1 class="s-title">실시간 결함 검출 — 촬영 → 전처리 → 추론 → 판정 → <em>로봇 배출</em></h1>
+      <p class="s-lead">사람이 샘플을 골라 보던 검사를 <b>전수 검사</b>로 바꿉니다.</p>
+    </div>
+    <div class="s-right">
+      <img src="../../assets/kaist-logo.png" alt="KAIST">
+      <div class="s-chip-lecture">제4강 <span>센서 융합과 공간 지능</span></div>
+    </div>
+  </div>
+  <div class="s-body">
+    <div class="flowline"><div class="fl blue" style="flex:1; padding:11px 7px;"><div class="ic">1</div><div class="t" style="font-size:16px;">① 촬영</div><div class="s">조명 + 카메라 · 조명 설계가 절반</div></div><div class="arr">→</div><div class="fl blue" style="flex:1; padding:11px 7px;"><div class="ic">2</div><div class="t" style="font-size:16px;">② 전처리</div><div class="s">정렬 · 노이즈 제거</div></div><div class="arr">→</div><div class="fl blue" style="flex:1; padding:11px 7px;"><div class="ic">3</div><div class="t" style="font-size:16px;">③ 추론</div><div class="s">비전 모델 판정 · 정상만 학습하는 이상 탐지</div></div><div class="arr">→</div><div class="fl green" style="flex:1; padding:11px 7px;"><div class="ic">4</div><div class="t" style="font-size:16px;">④ 판정</div><div class="s">양품 / 불량 기준선</div></div><div class="arr">→</div><div class="fl green" style="flex:1; padding:11px 7px;"><div class="ic">5</div><div class="t" style="font-size:16px;">⑤ 배출</div><div class="s">로봇이 양품·불량 분리</div></div></div><div style="margin-top:14px;"><div style="display:grid; grid-template-columns:repeat(2,1fr); gap:12px;"><div style="flex:1; min-width:0; border:1.5px solid var(--b2); border-radius:14px; overflow:hidden; background:#fff; display:flex; flex-direction:column;"><div style="background:#0066CC; color:#fff; padding:7px 13px; font-size:15px; font-weight:900;">이상 탐지 (Anomaly Detection)</div><div style="padding:10px 13px 8px 13px; flex:1;"><div style="display:flex; gap:7px; font-size:13.5px; line-height:1.42; color:var(--ink2); margin-bottom:5px;"><span style="color:#0066CC; font-weight:900; flex:none;">•</span><span>불량 사진이 충분하지 않은 경우가 많음</span></div><div style="display:flex; gap:7px; font-size:13.5px; line-height:1.42; color:var(--ink2); margin-bottom:5px;"><span style="color:#0066CC; font-weight:900; flex:none;">•</span><span><b>정상 데이터만</b> 학습해 벗어난 것을 잡음</span></div><div style="display:flex; gap:7px; font-size:13.5px; line-height:1.42; color:var(--ink2); margin-bottom:5px;"><span style="color:#0066CC; font-weight:900; flex:none;">•</span><span>PatchCore · MVTec AD가 대표 벤치마크</span></div></div></div><div style="flex:1; min-width:0; border:1.5px solid var(--green-line); border-radius:14px; overflow:hidden; background:#fff; display:flex; flex-direction:column;"><div style="background:#0d7a4b; color:#fff; padding:7px 13px; font-size:15px; font-weight:900;">검사 설계의 순서</div><div style="padding:10px 13px 8px 13px; flex:1;"><div style="display:flex; gap:7px; font-size:13.5px; line-height:1.42; color:var(--ink2); margin-bottom:5px;"><span style="color:#0d7a4b; font-weight:900; flex:none;">•</span><span>카메라를 어디에 몇 대 둘지</span></div><div style="display:flex; gap:7px; font-size:13.5px; line-height:1.42; color:var(--ink2); margin-bottom:5px;"><span style="color:#0d7a4b; font-weight:900; flex:none;">•</span><span>어떤 조명을 어떤 각도로 비출지</span></div><div style="display:flex; gap:7px; font-size:13.5px; line-height:1.42; color:var(--ink2); margin-bottom:5px;"><span style="color:#0d7a4b; font-weight:900; flex:none;">•</span><span>그다음이 모델 — <b>모델은 마지막</b></span></div></div></div></div></div><div style="margin-top:12px;"><div class="callout warn" style="align-items:center; padding:11px 16px;"><span class="ct">한계</span><div>카메라로 <b>보이지 않는 결함</b>은 원리적으로 잡을 수 없습니다 — 내부 결함은 X-ray·초음파·음향이 필요합니다.</div></div></div>
+  </div>
+  <div class="s-foot">
+    <span><b>KAIST 창업원</b> · 다크 팩토리 &amp; 피지컬 AI 10강 — 불을 끄고 돌아가는 공장의 공학과 경제학</span>
+    <span style="display:flex;align-items:center"><span class="dots"><i></i><i></i><i></i><i></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i></span>KAIST 창업원 최명재 교수 · 제4강 07 / 12</span>
+  </div>
+</div></body></html>

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../slides.css">
+<style>html,body{margin:0;padding:0;width:1280px;height:720px;overflow:hidden;}</style>
+</head><body>
+<div class="slide" id="s04">
+  <div class="s-head">
+    <div class="left">
+      <div class="s-kicker">FUSION · 센서 융합의 원리</div>
+      <h1 class="s-title">센서 융합 — <em>캘리브레이션 · 시간 동기화 · 칼만 필터</em></h1>
+      <p class="s-lead">믿을 수 있는 것을 더 믿고, <b>서로의 약점을 채우는</b> 과정입니다.</p>
+    </div>
+    <div class="s-right">
+      <img src="../../assets/kaist-logo.png" alt="KAIST">
+      <div class="s-chip-lecture">제4강 <span>센서 융합과 공간 지능</span></div>
+    </div>
+  </div>
+  <div class="s-body">
+    <div style="display:flex; flex-direction:column; gap:7px;"><div style="display:flex; align-items:stretch; gap:10px;"><div style="width:124px; flex:none; background:#0066CC; color:#fff; border-radius:10px; padding:8px 10px; font-size:12.5px; font-weight:900; display:flex; flex-direction:column; justify-content:center; line-height:1.3;">① 센서</div><div style="flex:1; display:flex; gap:8px; background:var(--b1); border:1.5px solid var(--b2); border-radius:11px; padding:8px;"><div style="flex:1; background:#fff; border:1.5px solid var(--b2); border-radius:9px; padding:7px 11px;"><div style="font-size:14px; font-weight:900; color:var(--b9); line-height:1.25;">엔코더</div><div style="font-size:12.3px; color:var(--slate); line-height:1.35; margin-top:1px;">짧은 시간 정확 · 오차 누적</div></div><div style="flex:1; background:#fff; border:1.5px solid var(--b2); border-radius:9px; padding:7px 11px;"><div style="font-size:14px; font-weight:900; color:var(--b9); line-height:1.25;">카메라</div><div style="font-size:12.3px; color:var(--slate); line-height:1.35; margin-top:1px;">절대 위치는 알지만 흔들림</div></div><div style="flex:1; background:#fff; border:1.5px solid var(--b2); border-radius:9px; padding:7px 11px;"><div style="font-size:14px; font-weight:900; color:var(--b9); line-height:1.25;">IMU · 힘 센서</div><div style="font-size:12.3px; color:var(--slate); line-height:1.35; margin-top:1px;">가속도 · 접촉력</div></div><div style="flex:1; background:#fff; border:1.5px solid var(--b2); border-radius:9px; padding:7px 11px;"><div style="font-size:14px; font-weight:900; color:var(--b9); line-height:1.25;">LiDAR</div><div style="font-size:12.3px; color:var(--slate); line-height:1.35; margin-top:1px;">거리 · 지도</div></div></div></div><div style="display:flex; align-items:stretch; gap:10px;"><div style="width:124px; flex:none; background:#0066CC; color:#fff; border-radius:10px; padding:8px 10px; font-size:12.5px; font-weight:900; display:flex; flex-direction:column; justify-content:center; line-height:1.3;">② 정합</div><div style="flex:1; display:flex; gap:8px; background:var(--b1); border:1.5px solid var(--b2); border-radius:11px; padding:8px;"><div style="flex:1; background:#fff; border:1.5px solid var(--b2); border-radius:9px; padding:7px 11px;"><div style="font-size:14px; font-weight:900; color:var(--b9); line-height:1.25;">캘리브레이션</div><div style="font-size:12.3px; color:var(--slate); line-height:1.35; margin-top:1px;">같은 좌표계로 맞추기</div></div><div style="flex:1; background:#fff; border:1.5px solid var(--b2); border-radius:9px; padding:7px 11px;"><div style="font-size:14px; font-weight:900; color:var(--b9); line-height:1.25;">시간 동기화</div><div style="font-size:12.3px; color:var(--slate); line-height:1.35; margin-top:1px;">같은 시각으로 맞추기 · PTP · TSN</div></div></div></div><div style="display:flex; align-items:stretch; gap:10px;"><div style="width:124px; flex:none; background:#0d7a4b; color:#fff; border-radius:10px; padding:8px 10px; font-size:12.5px; font-weight:900; display:flex; flex-direction:column; justify-content:center; line-height:1.3;">③ 융합</div><div style="flex:1; display:flex; gap:8px; background:var(--green-bg); border:1.5px solid var(--green-line); border-radius:11px; padding:8px;"><div style="flex:1; background:#fff; border:1.5px solid var(--green-line); border-radius:9px; padding:7px 11px;"><div style="font-size:14px; font-weight:900; color:var(--b9); line-height:1.25;">칼만 필터 · 팩터 그래프</div><div style="font-size:12.3px; color:var(--slate); line-height:1.35; margin-top:1px;">센서마다 불확실성을 가중치로 반영해 위치·자세를 추정</div></div></div></div></div><div style="margin-top:14px;"><div class="callout tip" style="align-items:center; padding:11px 16px;"><span class="ct">왜 섞으면 좋은가</span><div>엔코더는 짧은 시간에 정확하고, 카메라는 절대 위치를 알려 줍니다. <b>두 값을 적절히 섞으면</b> 더 정확하고 안정적인 추정이 나옵니다.</div></div></div><div style="margin-top:10px;"><div class="callout warn" style="align-items:center; padding:11px 16px;"><span class="ct">시간이 어긋나면</span><div>카메라와 라이다 시각이 몇 밀리초 어긋나도 <b>빠른 물체는 다른 위치</b>에 찍힙니다 — 네트워크 시각 동기화 표준 도입이 늘고 있습니다.</div></div></div>
+  </div>
+  <div class="s-foot">
+    <span><b>KAIST 창업원</b> · 다크 팩토리 &amp; 피지컬 AI 10강 — 불을 끄고 돌아가는 공장의 공학과 경제학</span>
+    <span style="display:flex;align-items:center"><span class="dots"><i></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>KAIST 창업원 최명재 교수 · 제4강 04 / 12</span>
+  </div>
+</div></body></html>

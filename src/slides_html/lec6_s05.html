@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../slides.css">
+<style>html,body{margin:0;padding:0;width:1280px;height:720px;overflow:hidden;}</style>
+</head><body>
+<div class="slide" id="s05">
+  <div class="s-head">
+    <div class="left">
+      <div class="s-kicker">TELEOPERATION · 데이터 파이프라인</div>
+      <h1 class="s-title">텔레오퍼레이션 데이터 파이프라인 — 수집 → 정제 → 라벨 → 학습 → <em>평가</em></h1>
+      <p class="s-lead">성공한 시연 <b>한 시간</b>을 모으는 데 사람의 시간이 몇 배로 듭니다.</p>
+    </div>
+    <div class="s-right">
+      <img src="../../assets/kaist-logo.png" alt="KAIST">
+      <div class="s-chip-lecture">제6강 <span>로봇 파운데이션 모델과 학습</span></div>
+    </div>
+  </div>
+  <div class="s-body">
+    <div class="flowline"><div class="fl blue" style="flex:1; padding:11px 7px;"><div class="ic">1</div><div class="t" style="font-size:16px;">① 수집</div><div class="s">VR · 리더 암 · 스페이스마우스 · 장갑</div></div><div class="arr">→</div><div class="fl blue" style="flex:1; padding:11px 7px;"><div class="ic">2</div><div class="t" style="font-size:16px;">② 정제</div><div class="s">실패 구간 잘라내기 · 성공 구간 추출</div></div><div class="arr">→</div><div class="fl blue" style="flex:1; padding:11px 7px;"><div class="ic">3</div><div class="t" style="font-size:16px;">③ 라벨</div><div class="s">작업 이름 · 언어 명령 붙이기</div></div><div class="arr">→</div><div class="fl blue" style="flex:1; padding:11px 7px;"><div class="ic">4</div><div class="t" style="font-size:16px;">④ 학습</div><div class="s">모방학습 · 파인튜닝</div></div><div class="arr">→</div><div class="fl green" style="flex:1; padding:11px 7px;"><div class="ic">5</div><div class="t" style="font-size:16px;">⑤ 평가</div><div class="s">학습에 안 쓴 데이터로 성공률 측정</div></div></div><div style="margin-top:14px;"><div style="display:grid; grid-template-columns:repeat(2,1fr); gap:12px;"><div style="flex:1; min-width:0; border:1.5px solid var(--b2); border-radius:14px; overflow:hidden; background:#fff; display:flex; flex-direction:column;"><div style="background:#0066CC; color:#fff; padding:7px 13px; font-size:15px; font-weight:900;">수집 장비</div><div style="padding:10px 13px 8px 13px; flex:1;"><div style="display:flex; gap:7px; font-size:13.5px; line-height:1.42; color:var(--ink2); margin-bottom:5px;"><span style="color:#0066CC; font-weight:900; flex:none;">•</span><span><b>VR 헤드셋</b> — 사람 손을 추적</span></div><div style="display:flex; gap:7px; font-size:13.5px; line-height:1.42; color:var(--ink2); margin-bottom:5px;"><span style="color:#0066CC; font-weight:900; flex:none;">•</span><span><b>리더 암</b> — 작은 로봇 팔을 잡고 움직이며 실제 로봇을 따라 움직이게</span></div><div style="display:flex; gap:7px; font-size:13.5px; line-height:1.42; color:var(--ink2); margin-bottom:5px;"><span style="color:#0066CC; font-weight:900; flex:none;">•</span><span>스페이스마우스 · 데이터 장갑 · 모션 캡처</span></div></div></div><div style="flex:1; min-width:0; border:1.5px solid var(--green-line); border-radius:14px; overflow:hidden; background:#fff; display:flex; flex-direction:column;"><div style="background:#0d7a4b; color:#fff; padding:7px 13px; font-size:15px; font-weight:900;">품질을 좌우하는 것</div><div style="padding:10px 13px 8px 13px; flex:1;"><div style="display:flex; gap:7px; font-size:13.5px; line-height:1.42; color:var(--ink2); margin-bottom:5px;"><span style="color:#0d7a4b; font-weight:900; flex:none;">•</span><span>그날 조종한 사람의 숙련도</span></div><div style="display:flex; gap:7px; font-size:13.5px; line-height:1.42; color:var(--ink2); margin-bottom:5px;"><span style="color:#0d7a4b; font-weight:900; flex:none;">•</span><span>같은 작업을 <b>여러 사람이 번갈아</b> 시연하면 더 유리</span></div><div style="display:flex; gap:7px; font-size:13.5px; line-height:1.42; color:var(--ink2); margin-bottom:5px;"><span style="color:#0d7a4b; font-weight:900; flex:none;">•</span><span>성공·실패 경계 사례를 얼마나 넣었는지</span></div></div></div></div></div><div style="margin-top:12px;"><div class="callout warn" style="align-items:center; padding:11px 16px;"><span class="ct">결국 비용과 사람의 문제</span><div>데이터 수집은 장비 문제가 아니라 <b>사람의 시간</b> 문제입니다 — 예산과 일정에 반드시 넣으세요.</div></div></div>
+  </div>
+  <div class="s-foot">
+    <span><b>KAIST 창업원</b> · 다크 팩토리 &amp; 피지컬 AI 10강 — 불을 끄고 돌아가는 공장의 공학과 경제학</span>
+    <span style="display:flex;align-items:center"><span class="dots"><i></i><i></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>KAIST 창업원 최명재 교수 · 제6강 05 / 12</span>
+  </div>
+</div></body></html>

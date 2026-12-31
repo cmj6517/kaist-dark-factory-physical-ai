@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../slides.css">
+<style>html,body{margin:0;padding:0;width:1280px;height:720px;overflow:hidden;}</style>
+</head><body>
+<div class="slide" id="s07">
+  <div class="s-head">
+    <div class="left">
+      <div class="s-kicker">DATA BOTTLENECK · 데이터 피라미드</div>
+      <h1 class="s-title">데이터가 병목이다 — 텍스트는 무한하지만 <em>행동 데이터</em>는 귀하다</h1>
+      <p class="s-lead">맨 위로 갈수록 값지고 희소합니다. 가장 비싼 데이터가 <b>실제 로봇 데이터</b>입니다.</p>
+    </div>
+    <div class="s-right">
+      <img src="../../assets/kaist-logo.png" alt="KAIST">
+      <div class="s-chip-lecture">제2강 <span>피지컬 AI의 원리</span></div>
+    </div>
+  </div>
+  <div class="s-body">
+    <div style="display:flex; flex-direction:column; gap:7px;"><div style="display:flex; align-items:stretch; gap:10px;"><div style="width:124px; flex:none; background:#0d7a4b; color:#fff; border-radius:10px; padding:8px 10px; font-size:12.5px; font-weight:900; display:flex; flex-direction:column; justify-content:center; line-height:1.3;">맨 위 · 실전 데이터</div><div style="flex:1; display:flex; gap:8px; background:var(--green-bg); border:1.5px solid var(--green-line); border-radius:11px; padding:8px;"><div style="flex:1; background:#fff; border:1.5px solid var(--green-line); border-radius:9px; padding:7px 11px;"><div style="font-size:14px; font-weight:900; color:var(--b9); line-height:1.25;">텔레오퍼레이션 · 실제 로봇</div><div style="font-size:12.3px; color:var(--slate); line-height:1.35; margin-top:1px;">가장 값지고 가장 비쌈 — 관절 명령과 성공 라벨까지 포함</div></div></div></div><div style="display:flex; align-items:stretch; gap:10px;"><div style="width:124px; flex:none; background:#0066CC; color:#fff; border-radius:10px; padding:8px 10px; font-size:12.5px; font-weight:900; display:flex; flex-direction:column; justify-content:center; line-height:1.3;">시뮬레이션</div><div style="flex:1; display:flex; gap:8px; background:var(--b1); border:1.5px solid var(--b2); border-radius:11px; padding:8px;"><div style="flex:1; background:#fff; border:1.5px solid var(--b2); border-radius:9px; padding:7px 11px;"><div style="font-size:14px; font-weight:900; color:var(--b9); line-height:1.25;">합성 데이터</div><div style="font-size:12.3px; color:var(--slate); line-height:1.35; margin-top:1px;">무한히 만들 수 있지만 현실과 차이(Sim-to-Real)가 있습니다</div></div></div></div><div style="display:flex; align-items:stretch; gap:10px;"><div style="width:124px; flex:none; background:#0066CC; color:#fff; border-radius:10px; padding:8px 10px; font-size:12.5px; font-weight:900; display:flex; flex-direction:column; justify-content:center; line-height:1.3;">사람 영상</div><div style="flex:1; display:flex; gap:8px; background:var(--b1); border:1.5px solid var(--b2); border-radius:11px; padding:8px;"><div style="flex:1; background:#fff; border:1.5px solid var(--b2); border-radius:9px; padding:7px 11px;"><div style="font-size:14px; font-weight:900; color:var(--b9); line-height:1.25;">인터넷 영상 · 시연 영상</div><div style="font-size:12.3px; color:var(--slate); line-height:1.35; margin-top:1px;">물체가 어떻게 움직이는지 배우기 좋지만 로봇 관절 명령은 없음</div></div></div></div><div style="display:flex; align-items:stretch; gap:10px;"><div style="width:124px; flex:none; background:#4d5d78; color:#fff; border-radius:10px; padding:8px 10px; font-size:12.5px; font-weight:900; display:flex; flex-direction:column; justify-content:center; line-height:1.3;">맨 아래 · 인터넷</div><div style="flex:1; display:flex; gap:8px; background:#eef1f6; border:1.5px solid #dde3ec; border-radius:11px; padding:8px;"><div style="flex:1; background:#fff; border:1.5px solid #dde3ec; border-radius:9px; padding:7px 11px;"><div style="font-size:14px; font-weight:900; color:var(--b9); line-height:1.25;">텍스트 · 이미지</div><div style="font-size:12.3px; color:var(--slate); line-height:1.35; margin-top:1px;">수십억 문서 — 하지만 로봇의 행동은 거의 없습니다</div></div></div></div></div><div style="margin-top:14px;"><div class="callout gate" style="align-items:center; padding:11px 16px;"><span class="ct">경쟁력</span><div>결국 <b>누가 더 많은 실전 데이터를 모으고, 그것을 다시 학습으로 돌리는가</b>가 경쟁력입니다.</div></div></div><div style="margin-top:10px;"><div class="callout tip" style="align-items:center; padding:11px 16px;"><span class="ct">데이터의 양과 다양성</span><div>한 공장에서만 모은 데이터는 다른 공장에 잘 전이되지 않습니다 — <b>다양성</b>이 양만큼 중요합니다.</div></div></div>
+  </div>
+  <div class="s-foot">
+    <span><b>KAIST 창업원</b> · 다크 팩토리 &amp; 피지컬 AI 10강 — 불을 끄고 돌아가는 공장의 공학과 경제학</span>
+    <span style="display:flex;align-items:center"><span class="dots"><i></i><i></i><i></i><i></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i></span>KAIST 창업원 최명재 교수 · 제2강 07 / 12</span>
+  </div>
+</div></body></html>

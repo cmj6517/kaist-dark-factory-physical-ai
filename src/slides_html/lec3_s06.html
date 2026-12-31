@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../slides.css">
+<style>html,body{margin:0;padding:0;width:1280px;height:720px;overflow:hidden;}</style>
+</head><body>
+<div class="slide" id="s06">
+  <div class="s-head">
+    <div class="left">
+      <div class="s-kicker">COMPUTING · 엣지 AI 칩과 실시간 제어</div>
+      <h1 class="s-title">엣지 AI 칩과 컴퓨팅 — <em>1ms 제어</em> vs <em>30~100ms 인지</em></h1>
+      <p class="s-lead">안전과 실시간이 걸린 계산은 <b>엣지로 내려보내는 것</b>이 원칙입니다.</p>
+    </div>
+    <div class="s-right">
+      <img src="../../assets/kaist-logo.png" alt="KAIST">
+      <div class="s-chip-lecture">제3강 <span>핵심 하드웨어</span></div>
+    </div>
+  </div>
+  <div class="s-body">
+    <div class="bar-row"><span class="lb" style="width:132px; font-size:13.5px;">관절 토크 제어 · 안전 정지</span><div class="bg"><div class="fill g" style="width:6%"></div></div><span class="val" style="width:92px;">1ms</span></div><div class="bar-row"><span class="lb" style="width:132px; font-size:13.5px;">물체 인식 · 자세 추정 (인지)</span><div class="bg"><div class="fill" style="width:30%"></div></div><span class="val" style="width:92px;">30~100ms</span></div><div class="bar-row"><span class="lb" style="width:132px; font-size:13.5px;">이상 감지 · 작업 지시</span><div class="bg"><div class="fill" style="width:55%"></div></div><span class="val" style="width:92px;">0.1~1초</span></div><div class="bar-row"><span class="lb" style="width:132px; font-size:13.5px;">생산 계획 · 품질 분석</span><div class="bg"><div class="fill" style="width:85%"></div></div><span class="val" style="width:92px;">분~일</span></div><div class="bar-row"><span class="lb" style="width:132px; font-size:13.5px;">클라우드 왕복 지연</span><div class="bg"><div class="fill" style="width:100%"></div></div><span class="val" style="width:92px;">100ms↑</span></div><div style="margin-top:14px;"><div style="display:grid; grid-template-columns:repeat(2,1fr); gap:12px;"><div style="flex:1; min-width:0; border:1.5px solid var(--green-line); border-radius:14px; overflow:hidden; background:#fff; display:flex; flex-direction:column;"><div style="background:#0d7a4b; color:#fff; padding:7px 13px; font-size:15px; font-weight:900;">로봇 안 · 실시간 제어</div><div style="padding:10px 13px 8px 13px; flex:1;"><div style="display:flex; gap:7px; font-size:13.5px; line-height:1.42; color:var(--ink2); margin-bottom:5px;"><span style="color:#0d7a4b; font-weight:900; flex:none;">•</span><span>실시간 운영체제(RTOS)와 마이크로컨트롤러</span></div><div style="display:flex; gap:7px; font-size:13.5px; line-height:1.42; color:var(--ink2); margin-bottom:5px;"><span style="color:#0d7a4b; font-weight:900; flex:none;">•</span><span>1밀리초 안에 관절을 안전하게 멈춤</span></div><div style="display:flex; gap:7px; font-size:13.5px; line-height:1.42; color:var(--ink2); margin-bottom:5px;"><span style="color:#0d7a4b; font-weight:900; flex:none;">•</span><span>네트워크가 끊겨도 동작해야 함</span></div></div></div><div style="flex:1; min-width:0; border:1.5px solid var(--b2); border-radius:14px; overflow:hidden; background:#fff; display:flex; flex-direction:column;"><div style="background:#0066CC; color:#fff; padding:7px 13px; font-size:15px; font-weight:900;">엣지 AI 칩 · 인지</div><div style="padding:10px 13px 8px 13px; flex:1;"><div style="display:flex; gap:7px; font-size:13.5px; line-height:1.42; color:var(--ink2); margin-bottom:5px;"><span style="color:#0066CC; font-weight:900; flex:none;">•</span><span>NVIDIA Jetson · 퀄컴 · 인텔 · 국내 NPU</span></div><div style="display:flex; gap:7px; font-size:13.5px; line-height:1.42; color:var(--ink2); margin-bottom:5px;"><span style="color:#0066CC; font-weight:900; flex:none;">•</span><span>카메라 영상을 읽고 물체를 인식</span></div><div style="display:flex; gap:7px; font-size:13.5px; line-height:1.42; color:var(--ink2); margin-bottom:5px;"><span style="color:#0066CC; font-weight:900; flex:none;">•</span><span>30~100ms면 충분</span></div></div></div></div></div><div style="margin-top:12px;"><div class="callout warn" style="align-items:center; padding:11px 16px;"><span class="ct">하드웨어가 SW 성능을 제한한다</span><div>엣지 칩 성능이 부족하면 비전 모델 크기를 줄여야 하고 <b>인식 정확도가 떨어집니다</b>.</div></div></div>
+  </div>
+  <div class="s-foot">
+    <span><b>KAIST 창업원</b> · 다크 팩토리 &amp; 피지컬 AI 10강 — 불을 끄고 돌아가는 공장의 공학과 경제학</span>
+    <span style="display:flex;align-items:center"><span class="dots"><i></i><i></i><i></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i></span>KAIST 창업원 최명재 교수 · 제3강 06 / 12</span>
+  </div>
+</div></body></html>
